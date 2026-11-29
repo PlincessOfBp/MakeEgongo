@@ -7700,5 +7700,48 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 찻숟가락 (月染 茶匙)",
+    "content": "월염 찻숟가락 (月染 茶匙)은 장기간 월현 전신망의 공명 신호와 월염 응축수에 노출되어 서늘한 은청색 잔광을 머금게 된 특수 청동 찻숟가락이다. 찻잔에 차를 붓고 이 숟가락으로 수면을 조용히 저어 내리면, 손끝을 타고 들려오는 불규칙한 회전 마찰이 부드럽게 완충된다. 동시에 검은 여울의 해저 태엽 축적탑에서 전해지는 초저주파 맥박이 찻물 표면 위에 0.04도의 완충 유격을 띤 정교하고 맑은 은청색 파문으로 동기화되어 나타난다. 숟가락 끝이 백자 찻잔 내벽에 닿을 때마다 날카로운 쇳소리 대신 잔잔하고 서늘한 울림이 스며들어 차가 식는 속도를 안온하게 정돈해 준다.",
+    "tags": [
+      "설정",
+      "월염현상",
+      "등대차한잔의시간",
+      "솔가지연안",
+      "두시오분"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-teaspoon",
+      "category": "기술",
+      "name": "월염 찻숟가락 (月染 茶匙)",
+      "summary": "월염 처리된 청동 찻숟가락으로, 차를 저을 때 잔 속 수면의 은청색 파문을 0.04도의 완충 유격에 맞춰 미세하게 조율하는 기물.",
+      "details": "월염 현상에 노출되어 서늘한 은청색 빛을 띠는 청동제 찻숟가락. 찻잔 속 차를 저을 때 검은 여울 해저 축적탑의 초저주파 박동과 0.04도의 완충 유격을 수면 위에 정교한 푸른 파문으로 고착·조율한다. 잔과의 마찰 소음을 차분한 은청색 울림으로 바꾸어 준다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-201",
+    "date": "2026-11-29",
+    "created_at": "2026-11-29T06:01:09+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom",
+      "w-culture-lantern",
+      "w-tech-wolyeom-teacup",
+      "w-tech-wolyeom-saucer",
+      "w-tech-wolhyeon-backlash-gear",
+      "w-tech-wolyeom-teaspoon"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
