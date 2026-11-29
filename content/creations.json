@@ -7743,5 +7743,42 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "식지 않는 소용돌이",
+    "content": "탁자 위의 '월염 찻잔'에 담긴 찻물은 겉보기엔 그저 맑은 갈색이었으나, '월염 찻숟가락'이 수면에 닿는 찰나 은청색의 미세한 동심원이 소용돌이처럼 피어올랐다. 세린은 찻숟가락의 자루를 쥔 채 시계 방향으로 아주 천천히 반 바퀴를 돌렸다. 덜컥거리지 않는 매끄러운 저항감. 숟가락 끝을 통해 손가락 관절로 전해지는 미세한 진동은, 검은 여울 해저에서 침전 치차들이 지상 시계망과 주고받는 바로 그 0.04도의 완충 유격이었다. \"그렇게 천천히 저으면 차가 식을 텐데.\" 모겐이 맞은편 의자에 등을 깊숙이 묻으며 농담처럼 한마디를 얹었다. 하지만 라잔은 찻주전자의 뚜껑을 가만히 누르며 조용히 고개를 저었다. \"월염이 든 숟가락으로 바다의 박자를 맞추면 차는 식지 않는다. 온기가 흩어지는 틈새를 바다가 채워주니까.\" 세린이 숟가락을 건져 올리자, 찻물 한가운데 은빛 파문이 정확히 0.04도의 간격으로 잔물결을 그리며 멈추었다. 사구 해변의 거칠던 파편이, 등대 망루의 서릿발과 시계탑의 탈진기를 거쳐, 마침내 세 사람이 둘러앉은 이 작은 찻잔 속에서 조용하고 따뜻한 쉼표 하나로 완성되어 있었다.",
+    "tags": [
+      "솔가지등대",
+      "월염찻숟가락",
+      "월염찻잔",
+      "등대차",
+      "완충유격",
+      "일상"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-202",
+    "date": "2026-11-29",
+    "created_at": "2026-11-29T09:33:28+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teaspoon",
+      "w-tech-wolyeom-teacup",
+      "w-tech-wolyeom-teapot",
+      "w-tech-wolhyeon-backlash-gear",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
