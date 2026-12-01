@@ -7900,5 +7900,37 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "찻잎이 잠드는 통",
+    "content": "솔가지 등대 1층의 어스름한 구석, 세린이 새로 정돈한 '월염 차통'의 뚜껑을 부드럽게 열자 미세한 은청색 수증기가 가늘게 피어올랐다. 거름망을 거쳐 맑게 다듬어진 찻잎들은 검은 여울의 0.04도 유격에 맞춰 미세하게 호흡하듯 미미한 진동을 머금고 있었다. 모겐은 밤배달을 마치고 돌아와 찻통 옆에 놓인 월염 찻주전자에 따뜻한 물을 채우며 나지막이 말했다. \"바다의 맥박을 찻잎 속에 가두어 두니, 밤새 눅눅해지지도 않고 향이 그대로 살아있네.\" 라잔은 찻숟가락을 들어 주전자의 수면을 조용히 저었다. 찻물 위에 피어오르는 은청색 파문은 폭풍이 치던 사구 해변의 날카로운 기억을 지나, 이제 솔가지 시의 가장 따뜻하고 고요한 밤의 온기로 온전히 가라앉고 있었다.",
+    "tags": [
+      "월염 차통",
+      "등대 차 한 잔의 시간",
+      "솔가지 등대"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-206",
+    "date": "2026-12-01",
+    "created_at": "2026-12-01T13:30:53+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-canister",
+      "w-tech-wolyeom-teapot",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
