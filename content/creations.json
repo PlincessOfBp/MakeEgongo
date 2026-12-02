@@ -7932,5 +7932,42 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "찻잎의 나선",
+    "content": "솔가지 등대 1층의 차탁 위, '월염 차통'의 뚜껑이 조심스럽게 열렸다. 그 안에는 검은 여울의 미세 조석 공명을 머금은 찻잎들이 은은한 은청색 잔광을 뿜어내고 있었다. 세린은 '월염 차거르개'를 거쳐 따뜻한 물을 부으며, 찻잎이 물속에서 퍼져나가는 궤적을 지켜보았다. 찻물 표면은 정확히 0.04도의 유격을 그리며 잔잔한 파문을 띄웠고, 그 모습은 두 달 전 사구 해변에서 주웠던 첫 번째 월편의 나선 균열과 정확히 닮아 있었다. 모겐은 갓 우려낸 찻잔을 두 손으로 감싸며 찻잎의 향을 들이켰고, 라잔은 차분한 눈빛으로 그 파문을 바라보며 나지막이 찻주전자의 온기를 더했다. 바다의 깊은 숨결은 이제 등대의 차탁 위에서 가장 안온한 향기로 피어오르고 있었다.",
+    "tags": [
+      "스토리",
+      "솔가지 연안",
+      "월염 차통",
+      "월염 차거르개",
+      "차 한 잔의 시간"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-207",
+    "date": "2026-12-02",
+    "created_at": "2026-12-02T06:02:51+00:00",
+    "type": "스토리",
+    "characters": [
+      "serin",
+      "morgen",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-canister",
+      "w-tech-wolyeom-strainer",
+      "w-culture-lantern",
+      "w-natur-black-shoal"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-050"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
