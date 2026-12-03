@@ -1060,6 +1060,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-cloth-box",
+      "category": "기술",
+      "name": "월염 다건 보관함",
+      "summary": "월염 다건의 은청색 이슬과 잔향을 보존하기 위해 석영 가루와 완충 림을 내장한 특수 소형 상자.",
+      "details": "다건에 스며든 월사와 찻자리의 여운이 흩어지지 않도록 밀폐하며, 0.04도의 진동 유격을 유지해 다음 날의 공명 차 준비를 돕는다.",
+      "created": "2026-12-03",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
