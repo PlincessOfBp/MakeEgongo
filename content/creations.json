@@ -8121,5 +8121,42 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "은빛 상자에 스며드는 밤",
+    "content": "새벽의 은빛 잔향이 가라앉은 등대 1층, 라잔은 '월염 다건'을 꼼꼼히 개어 새로 제작된 '월염 다건 보관함' 안쪽에 집어넣었다. 석영 가루와 완충 림이 내장된 소형 상자 안으로 다건이 닿자, 그간 찻잔과 차받침에서 거두어들였던 서늘한 이슬과 미세한 월사 입자들이 사르르 스며들며 은청색 광채를 아늑하게 감싸 안았다. 모겐은 전신국 배달 가방을 챙기며 상자 틈새로 흘러나오는 맑은 풍경 소리의 잔향을 눈여겨보았다. \"차를 닦아낸 천 조각까지 이렇게 보존하니, 밤새 울리던 심해의 맥박이 이 작은 상자 속에 온전히 잠드는 셈이군.\" 세린은 월광 굴절 안경을 벗어 주머니에 넣으며 고개를 끄덕였다. 두 달 전 사구 해변의 거친 폭풍에서 흩어졌던 파편의 기억은, 이제 시계와 전신선을 거쳐 이 작은 보관함 속 고요한 온기로 깊이 뿌리내리고 있었다.",
+    "tags": [
+      "스토리",
+      "라잔",
+      "세린",
+      "모겐",
+      "월염 다건 보관함",
+      "월염 다건"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-212",
+    "date": "2026-12-03",
+    "created_at": "2026-12-03T18:00:50+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-cloth",
+      "w-tech-wolyeom-cloth-box",
+      "w-natur-coast"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-052"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
