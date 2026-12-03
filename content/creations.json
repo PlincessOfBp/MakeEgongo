@@ -8087,5 +8087,39 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "다건에 밴 은빛 저녁",
+    "content": "솔가지 등대 1층의 탁자 위, '월염 다건 보관함'의 뚜껑이 조심스럽게 닫혔다. 석영 가루가 내장된 완충 림 덕분에 상자 안은 검은 여울의 0.04도 유격과 은청색 이슬의 잔향을 고스란히 품은 채 미세하게 떨리고 있었다. 라잔은 찻잔을 닦아내던 삼베 다건을 보관함에 넣으며 창밖을 내다보았다. 도시의 전신주마다 맺힌 월심 선로 감응기의 이슬방울들이 밤안개 속에서 차분한 은빛 호흡을 이어가고 있었다. 모겐은 배달 가방을 어깨에 메며 상자 표면에 맺힌 잔광을 신기하다는 듯 바라보았고, 세린은 월빛 수첩에 다건이 거둔 마지막 소리의 결을 정갈하게 적어 내려갔다. 폭풍의 밤에 해변을 할퀴던 차가운 파편의 조각들은 이제 등대 구석의 작은 보관함 속에서 도시의 가장 따뜻하고 조용한 밤의 온기로 깊이 스며들어 있었다.",
+    "tags": [
+      "월염 다건 보관함",
+      "다건",
+      "잔향",
+      "등대",
+      "솔가지 연안"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-211",
+    "date": "2026-12-03",
+    "created_at": "2026-12-03T13:02:29+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-cloth",
+      "w-tech-wolyeom-cloth-box",
+      "w-natur-coast"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
