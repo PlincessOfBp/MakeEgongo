@@ -8236,5 +8236,40 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "청동 테두리에 머무는 고요",
+    "content": "등대 창가로 비스듬히 넘어가는 저녁노을이 찻상 위 '월염 다반'의 청동 테두리를 붉고 푸르게 물들였다. 라잔은 방금 우려낸 월염 찻주전자와 찻잔들을 차례로 다반의 완충 석영 판 위에 올려놓았다. 예전 같았으면 검은 여울의 만조가 등대 기초를 두드릴 때마다 식탁 위의 찻잔들이 미세하게 덜컹거리며 쇳소리를 냈을 터였다. 그러나 새로 받쳐 둔 다반은 0.04도의 유격 진동을 스펀지처럼 머금으며 테두리를 따라 나지막한 은청색 잔광만을 맴돌릴 뿐이었다. 배달 가방을 내려놓고 의자에 걸터앉은 모겐이 다반 위를 물끄러미 바라보았다. \"쟁반 하나 바꿨을 뿐인데, 찻물이 거짓말처럼 잔잔하네.\" 세린은 석영 안경 너머로 찻잔 표면을 들여다보며 작게 미소 지었다. \"검은 여울의 거대한 파동이 이 청동 테두리 안에서 서로 상쇄되며 완전히 숨을 죽인 거예요.\" 라잔이 김이 피어오르는 잔을 둘의 앞으로 밀어주었다. 사구 해변의 거친 파편으로 시작되었던 바다의 숨결이, 마침내 작은 찻쟁반의 고요 속으로 안온하게 스며들고 있었다.",
+    "tags": [
+      "솔가지연안",
+      "등대",
+      "월염다반",
+      "차한잔의시간",
+      "휴식"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-215",
+    "date": "2026-12-05",
+    "created_at": "2026-12-05T06:01:13+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teatray",
+      "w-tech-wolyeom-teacup",
+      "w-tech-wolyeom-teapot",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
