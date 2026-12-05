@@ -1082,6 +1082,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-teashelf",
+      "category": "기술",
+      "name": "월염 다가 (月染 茶架)",
+      "summary": "등대 벽체에 고정되어 월염 다반과 다구 일체를 흔들림 없이 지탱하는 석영 완충형 청동 차선반.",
+      "details": "월염 처리된 청동 지지대와 석영 완충 관절로 제작되어, 등대 벽면을 타고 전해지는 검은 여울의 진동과 조석 맥동을 흡수하는 특수 다구 거치 선반이다. 월염 다반을 얹어두면 0.04도의 유격을 보존하며 다구들의 온기와 잔향을 안정적으로 보존한다.",
+      "created": "2026-12-05",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
