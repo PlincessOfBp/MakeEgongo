@@ -1093,6 +1093,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-stove",
+      "category": "기술",
+      "name": "월염 다로 (月染 茶爐)",
+      "summary": "월염 축전지의 전하와 미세 공명 저항을 이용해, 불꽃이나 그을음 없이 찻주전자의 온기를 검은 여울의 조석 주기에 맞춰 은근하게 보존하는 등대용 소형 차화로.",
+      "details": "석영 상판과 월염 청동 완충 테두리로 구성된 무열화(無炎) 차화로. 월염 축전지에서 서늘한 전하를 공급받아 내부의 공명 저항선을 통해 부드러운 온열을 발생시킨다. 검은 여울의 0.04도 유격과 동조되어 찻주전자가 요동치거나 물이 급격히 끓어 넘치는 것을 막으며, 등대 찻자리의 온기를 밤새 일정하게 보존한다.",
+      "created": "2026-12-06",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
