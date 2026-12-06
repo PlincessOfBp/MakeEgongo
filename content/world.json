@@ -1115,6 +1115,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-tealog",
+      "category": "기술",
+      "name": "월염 다록 (月染 茶錄)",
+      "summary": "월염 다온계와 다로로 보존된 차의 온도, 그리고 검은 여울의 조석 주파수를 월사 잉크로 나란히 기록하는 등대 전용 차 기록첩.",
+      "details": "월염 응축 증기로 가공되어 바닷바람과 습기에도 변형되지 않는 은청색 삼베 종이로 제작된 기록첩. 월염 다온계로 측정한 차의 미온과 검은 여울의 조석 맥동, 0.04도의 완충 유격을 월사 잉크로 병기하여 등대 찻자리의 안온한 시간과 바다의 호흡을 영구히 보존한다.",
+      "created": "2026-12-06",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
