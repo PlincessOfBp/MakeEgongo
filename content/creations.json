@@ -8568,5 +8568,45 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "온도와 파문이 겹치는 기록",
+    "content": "등대 1층 차탁 위, '월염 다로'의 석판 곁에 새로 물려놓은 '월염 다온계'의 석영관 안쪽에서 은청색 액주가 잔잔하게 오르내렸다. 세린은 월광 굴절 안경을 고쳐 쓰며, 액주가 가리키는 온도 눈금과 그 옆에서 미세하게 파동 치는 검은 여울의 조석 주파수를 '월염 다록'의 은백색 유선지에 차분히 적어 내려갔다.\n\n\"온도가 전혀 떨어지지 않아요. 조석 주파수가 둔해지면 다로의 저항이 서늘해지고, 만조가 밀려오면 온기가 은근하게 차오르네요.\"\n\n모겐은 전신국 배달 가방을 옆에 둔 채 기록첩 위로 떨어진 은청색 잔광을 가만히 더듬었다. 두 달 전 사구 해변에서 손을 할퀴던 차가운 월편의 파편들은 이제 시계탑의 초침과 전신선 이슬을 거쳐, 라잔의 찻주전자 온도를 보존하는 정교한 수치로 받아 적혀 있었다.\n\n라잔은 온기가 일정하게 유지된 찻주전자를 들어 세린과 모겐의 잔을 다시 채웠다. \"바다의 맥박을 적던 수첩에 이제 차가 식지 않는 시간까지 적히는군.\" 라잔의 낮고 차분한 목소리와 함께, 등대 차 한 잔의 시간은 심해의 태엽과 함께 정갈한 기록집 속에 안온하게 머물고 있었다.",
+    "tags": [
+      "라잔",
+      "세린",
+      "모겐",
+      "솔가지연안",
+      "월염다온계",
+      "월염다록",
+      "등대차한잔의시간"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-223",
+    "date": "2026-12-07",
+    "created_at": "2026-12-07T02:30:47+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-stove",
+      "w-tech-wolyeom-thermometer",
+      "w-tech-wolyeom-tealog",
+      "w-tech-wolyeom-teapot",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-055"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
