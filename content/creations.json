@@ -8645,5 +8645,47 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 다록함 (月染 茶錄函)",
+    "content": "'월염 다록함'은 월염 다록에 월사 잉크로 적어 내려간 온도와 조석 주파수 기록이 햇빛이나 외부 진동으로 인해 빛을 잃거나 왜곡되지 않도록 보호하는 등대 전용 차광 보관함이다.\n\n월염 처리된 청동 외벽과 내부의 차광 석영판으로 이루어져 있으며, 함 바닥에는 미세한 완충용 융과 함께 월사 가루가 얇게 입혀져 있다. 등대 1층 다가(茶架)의 가장 안쪽에 고정되는 이 상자는 검은 여울의 초저주파 공명을 흡수해 내부의 서늘한 은청색 이슬을 미세하게 순환시킨다. 이 순환 현상은 월염 다록의 종이에 스며든 푸른 잔향과 온도의 궤적이 시간의 흐름 속에서도 휘발되지 않고 영구히 고착되도록 돕는다.\n\n라잔이 찻자리를 정돈하고 다록을 이 상자에 넣고 뚜껑을 닫을 때, 솔가지 시의 밤은 바다가 남긴 가장 온화한 수치들을 품은 채 고요히 잠에 든다.",
+    "tags": [
+      "설정",
+      "월염다록함",
+      "등대",
+      "월편",
+      "솔가지시"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-tealog-box",
+      "category": "기술",
+      "name": "월염 다록함 (月染 茶錄函)",
+      "summary": "월염 다록에 적힌 은청색 온도 및 조석 주파수 기록이 햇빛이나 외부 진동으로 인해 휘발되지 않도록 정갈하게 보존하는 석영 완충형 차광 보관함.",
+      "details": "월염 처리된 청동 외벽과 차광 석영 내부판, 완충 융으로 제작된 소형 보관함. 등대 1층 차선반(월염 다가)에 고정되어 검은 여울의 미세 조석 공명을 머금어 내부 이슬을 순환시킨다. 이를 통해 월사 잉크로 적은 월염 다록의 기록 잔향과 미온 수치를 변색 없이 영구 보존한다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-225",
+    "date": "2026-12-08",
+    "created_at": "2026-12-08T09:31:17+00:00",
+    "type": "설정",
+    "characters": [
+      "serin",
+      "rajan",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-tealog",
+      "w-tech-wolyeom-teashelf",
+      "w-tech-wolbitnotebook",
+      "w-tech-wolsaink",
+      "w-tech-wolyeom-tealog-box"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]

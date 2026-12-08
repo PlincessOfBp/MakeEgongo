@@ -1126,6 +1126,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-tealog-box",
+      "category": "기술",
+      "name": "월염 다록함 (月染 茶錄函)",
+      "summary": "월염 다록에 적힌 은청색 온도 및 조석 주파수 기록이 햇빛이나 외부 진동으로 인해 휘발되지 않도록 정갈하게 보존하는 석영 완충형 차광 보관함.",
+      "details": "월염 처리된 청동 외벽과 차광 석영 내부판, 완충 융으로 제작된 소형 보관함. 등대 1층 차선반(월염 다가)에 고정되어 검은 여울의 미세 조석 공명을 머금어 내부 이슬을 순환시킨다. 이를 통해 월사 잉크로 적은 월염 다록의 기록 잔향과 미온 수치를 변색 없이 영구 보존한다.",
+      "created": "2026-12-08",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
