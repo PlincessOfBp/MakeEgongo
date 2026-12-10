@@ -8934,5 +8934,38 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "찻잎의 기록",
+    "content": "새벽의 은청색 잔광이 등대 창틀을 스칠 때, 세린은 새로 꺼내 든 '월염 다필'의 석영 촉을 '월염 다록' 위에 가볍게 대었다. 찻잔 수면의 0.04도 유격을 정돈한 직후라 그런지, 잉크는 붓을 대기도 전에 은은한 푸른빛을 머금고 종이 위로 매끄럽게 미끄러졌다. 라잔이 온기가 남은 찻주전자를 기울여 마지막 잔을 채우자, 모겐은 전신국에서 들고 온 구리 리본의 마무리를 짓고 자리에 앉았다. 세린이 쓴 글씨는 불빛 없이도 어둠 속에서 선명하게 빛나며 검은 여울의 조석 주파수와 찻물의 온도를 완벽하게 묶어냈다. 두 달 전 사구 해변의 차가운 파편에서 시작된 밤의 기록은, 이제 찻자리의 정갈한 여백 속에서 가장 따뜻한 언어로 남고 있었다.",
+    "tags": [
+      "월염 다필",
+      "월염 다록",
+      "등대 찻자리",
+      "심해 맥박"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-232",
+    "date": "2026-12-10",
+    "created_at": "2026-12-10T18:03:35+00:00",
+    "type": "단편",
+    "characters": [
+      "serin",
+      "rajan",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teapen",
+      "w-tech-wolyeom-tealog",
+      "w-geo-solgaji"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
