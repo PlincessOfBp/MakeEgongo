@@ -8894,5 +8894,45 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 다필 (月染 茶筆)",
+    "content": "월염 다침이 찻잔 수면의 거친 파문을 정돈하는 데 쓰인다면, '월염 다필'은 다록과 기록첩의 여백에 찻자리의 미세한 공명 변화를 시각적으로 기록하기 위해 고안된 특수 필기구다. 월염 처리된 가는 청동 축과 석영 촉으로 이루어져 있으며, 찻잔 속 0.04도 유격에서 묻어난 은청색 미세 액주를 찍어 글을 쓸 수 있다. 이 펜으로 적힌 기록은 햇빛 아래에서는 은은한 은빛을 띠고, 밤이나 어두운 실내에서는 월사 잉크처럼 스스로 서늘한 푸른빛을 내뿜어 별도의 조명 없이도 선명하게 읽힌다. 라잔과 세린은 이 도구를 통해 매일 밤 등대에서 나누는 차의 온도와 바다의 맥박을 온전히 한 권의 기록으로 엮어내기 시작했다.",
+    "tags": [
+      "기술",
+      "다구",
+      "기록",
+      "월염",
+      "월사"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-teapen",
+      "category": "기술",
+      "name": "월염 다필 (月染 茶筆)",
+      "summary": "찻자리의 공명과 온도를 은청색 잔광으로 기록하기 위해 월염 청동과 석영 촉으로 제작된 특수 필기구.",
+      "details": "월염 처리된 가느다란 청동 축 내부에 미세한 월염 응축수를 머금고 있으며, 석영 촉을 통해 찻잔의 0.04도 유격 잔여물을 찍어 기록할 수 있는 도구. 어둠 속에서도 은은한 푸른빛을 내어 '월빛 수첩'이나 '월염 다록'의 기록을 보완한다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-231",
+    "date": "2026-12-10",
+    "created_at": "2026-12-10T13:30:41+00:00",
+    "type": "설정",
+    "characters": [
+      "serin",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-tealog",
+      "w-tech-wolyeom-teapick",
+      "w-tech-wolsaink",
+      "w-tech-wolyeom-teapen"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
