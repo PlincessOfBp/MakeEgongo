@@ -8812,5 +8812,46 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 다침 (月染 茶針)",
+    "content": "월염 현상으로 서늘한 은청색 빛을 띠는 청동 핀과 석영 손잡이로 제작된 등대 전용 차 조율 바늘. 월염 다해(나눔그릇)에서 찻잔으로 차를 나누어 담은 뒤, 수면에 맺히는 0.04도의 공명 파동이 미세하게 과도하거나 잔여물로 결이 흐려졌을 때, 핀 끝을 수면에 살며시 대어 공명 잔물결을 정갈하게 재정렬한다.\n\n바늘 끝이 찻물 표면에 닿는 순간 잔 속의 은청색 파문은 등대 하부 및 검은 여울에서 밀려오는 맥박과 정밀하게 공조하며, 수면에 뜬 미세 거품과 잔여 입자를 바늘 끝으로 훔쳐내어 다듬어 준다. 세린이 월현 차율관의 조율 구조를 응용해 등대 다구의 마무리를 위해 고안하였으며, 라잔이 차를 손님에게 건네기 전 잔의 숨결을 가다듬는 도구로 사용된다.",
+    "tags": [
+      "설정",
+      "월염",
+      "다구",
+      "솔가지등대",
+      "세린",
+      "라잔"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-teapick",
+      "category": "기술",
+      "name": "월염 다침 (月染 茶針)",
+      "summary": "월염 처리된 청동 핀으로 찻잔 수면의 0.04도 공명 파문을 가다듬고 잔여 입자를 정돈하는 특수 차 조율 바늘.",
+      "details": "월염 처리된 청동 선재와 석영 손잡이로 구성된 다구 기물. 월염 다해에서 나뉜 찻물의 수면에 핀 끝을 살짝 대어 검은 여울의 조석 박동과 0.04도의 완충 유격에 맞게 파문 결을 정갈하게 정렬하고 미세 거품을 거두어낸다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-229",
+    "date": "2026-12-10",
+    "created_at": "2026-12-10T02:31:41+00:00",
+    "type": "설정",
+    "characters": [
+      "serin",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-faircup",
+      "w-tech-wolyeom-teacup",
+      "w-culture-lantern",
+      "w-tech-wolyeom-teapick"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
