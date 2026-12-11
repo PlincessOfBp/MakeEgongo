@@ -9007,5 +9007,46 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 다인 (月染 茶印)",
+    "content": "월염 처리된 청동과 미세 석영 인면(印面)으로 제작된 등대 전용 차 직인. '월염 다필'로 '월염 다록'에 적어 내려간 은청색 기록의 결미에 이 직인을 꾹 눌러 찍으면, 찻자리의 온도와 검은 여울의 조석 주파수가 0.04도의 완충 유격 안에서 완벽히 균형을 이루었음이 광학적으로 정착된다.\n\n석영 인면 끝에는 검은 여울 해저 침전 치차의 나선 궤적과 등대의 월현 부호가 미세하게 돋을새김되어 있다. 다록의 유선지 위에 인장을 찍는 순간, 찻상 주변에 차올라 있던 은청색 잔광이 인면으로 모여들며 서늘하고 정갈한 푸른 직인 문양으로 굳어진다. 라잔이 밤당직과 등대 차 한 잔의 시간을 마무리하며 기록의 끝에 묵묵히 마침표를 찍듯 내리press하는 기물이다.",
+    "tags": [
+      "솔가지연안",
+      "월염현상",
+      "등대차한잔의시간",
+      "월염다인",
+      "기술설정"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-seal",
+      "category": "기술",
+      "name": "월염 다인 (月染 茶印)",
+      "summary": "월염 다록의 은청색 기록 끝에 찻자리의 완성과 검은 여울의 동기화 상태를 석영 인면으로 눌러 고착시키는 등대 전용 차 직인.",
+      "details": "월염 처리된 청동과 석영으로 제작된 인장. 찻자리의 공명 온도가 정점에 도달했을 때 월염 다록에 찍어 기록의 완결을 광학적으로 밀봉·정착시킨다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-234",
+    "date": "2026-12-11",
+    "created_at": "2026-12-11T10:03:54+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teapen",
+      "w-tech-wolyeom-tealog",
+      "w-culture-lantern",
+      "w-tech-wolyeom-seal"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
