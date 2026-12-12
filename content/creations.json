@@ -9086,5 +9086,45 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "함(函)에 담긴 새벽의 맥박",
+    "content": "석영 인면이 '월염 다록'의 은백색 유선지 끝을 묵직하게 누르자, 파들거리던 은청색 활자들이 맑은 서리처럼 차분하게 고착되었다. 바다의 0.04도 유격과 찻잔의 온도가 하나의 정갈한 직인 아래 매듭지어진 순간이었다. 라잔은 묵묵히 손을 뻗어 벽가에 놓여 있던 '월염 다록함'의 뚜껑을 들어 올렸다. 석영 완충 림이 내장된 차광 상자의 안쪽은 등대의 그 어떤 어둠보다 서늘하고 고요했다. 세린이 조심스레 건넨 기록첩이 함 속 완충 패드에 닿자, 상자 가장자리를 감싸던 은청색 미세 잔광이 사르르 가라앉으며 바깥의 진동을 완전히 차단했다. \"이걸로 오늘 새벽의 바다는 안전하게 잠들었군.\" 라잔의 낮고 평온한 목소리에, 모겐은 등대 덧창을 삐걱거리며 활짝 밀어 열었다. 수평선 너머로 쏟아져 들어온 맑은 아침 햇살이 차탁 위의 다구들을 따뜻하게 어루만졌다. 두 달 전 사구 해변에서 손을 할퀴던 서늘한 월편의 파편들은, 이제 거친 풍파를 지나 사람의 찻자리를 지키는 가장 안온한 기록이 되어 등대의 깊은 품속에 영구히 봉안되고 있었다.",
+    "tags": [
+      "솔가지등대",
+      "월염다록함",
+      "월염다인",
+      "월염다록",
+      "라잔",
+      "세린",
+      "모겐"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-236",
+    "date": "2026-12-12",
+    "created_at": "2026-12-12T00:01:29+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-seal",
+      "w-tech-wolyeom-tealog",
+      "w-tech-wolyeom-tealog-box",
+      "w-culture-lantern",
+      "w-tech-wolyeom-teapot"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-058"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
