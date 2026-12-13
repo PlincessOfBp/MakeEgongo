@@ -9242,5 +9242,41 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "오전 열 시의 동판 리본",
+    "content": "오전의 햇살이 솔가지 연안 전신국 바닥을 비스듬히 메울 무렵, 모겐은 타석기 배출구에 고여 있던 얇은 구리 리본 한 타래를 집어 올렸다. 새벽 내내 등대 차탁의 0.04도 유격을 받아 적던 동판 위에는 이제 시내 상인들의 석탄 주문과 기차역 배송 통지문이 드문드문 찍혀 있었다. 밤새 차갑게 날을 세우던 은청색 월염 광채는 낮의 조도 속에서 수줍은 백회색으로 숨을 죽인 채, 거칠던 금속 톱니의 물림을 유연하게 감싸 안고 있었다. 모겐은 리본 끝을 매만지며 코트 단추를 풀었다. 찢어질 듯 날카롭게 튀던 신호음 대신, 등대에서 라잔이 우려내던 찻물의 완만한 온기가 여전히 전선관 어딘가에 스며 숨 쉬고 있는 듯했다. 심해의 태엽이 돌고 도시가 일터로 깨어나도, 그 틈새엔 새벽에 새겨둔 작은 쉼표 하나가 여전히 바래지 않고 버티고 있었다.",
+    "tags": [
+      "솔가지연안",
+      "전신국",
+      "모겐",
+      "월현타석기",
+      "일상",
+      "여운"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-240",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T00:01:13+00:00",
+    "type": "단편",
+    "characters": [
+      "morgen",
+      "rajan",
+      "serin"
+    ],
+    "world_settings": [
+      "w-org-telegraph",
+      "w-tech-wolhyeontypewriter",
+      "w-tech-wolyeom",
+      "w-tech-wolhyeon-backlash-gear"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
