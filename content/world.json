@@ -1203,6 +1203,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-line-repeater",
+      "category": "기술",
+      "name": "월염 전신 중계기",
+      "summary": "도심 전신선에 흐르는 심해 응답 신호와 0.04도 유격을 정돈하여 은청색 이슬의 발광 잔상을 일정하게 유지시키는 공명 중계 장치.",
+      "details": "월염 응축수의 전하와 완충 림을 내장하여, 전신국에서 송출되는 신호의 과부하를 막고 도심 골목마다 가설된 선로 감응기의 시인성을 높인다.",
+      "created": "2026-12-13",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
