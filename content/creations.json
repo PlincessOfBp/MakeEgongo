@@ -9322,5 +9322,43 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "선로 끝에서 울린 종소리",
+    "content": "등대 1층 벽면에 가설된 '월염 전신 수신종'의 작은 청동 추가 맑고 청아한 타종음을 울렸다. 뎅—. 쇳소리의 파열음 대신, 검은 여울의 0.04도 유격을 머금은 서늘한 은청색 공명음이 등대 바닥을 잔잔히 울렸다. 모겐이 시내 전신국 본선에서 가설 신호를 보낸 순간이었다.\n\n세린은 석영 안경을 고쳐 쓰며 수신종 측면의 미세한 림을 살폈다. 타종과 동시에 림 주변으로 은청색 미세 파문이 동심원을 그리며 퍼져나갔고, 그 결은 찻상 위 월염 찻잔에 남은 파문과 정확히 포개어졌다. 전신망을 타고 흐르는 신호가 등대의 차탁에 머무는 온기와 완벽하게 동조하고 있었다.\n\n라잔은 차선반에 손을 얹은 채 나지막이 말했다. \"예전엔 전신이 오면 전선이 찢어질 듯 울어대 등대 손님들이 찻잔을 떨어뜨리곤 했지. 이제는 차를 마시다가도 그저 바람이 지나간 줄 알겠군.\" 모겐의 송신 부호가 수신종의 떨림판을 스치며 벽면에 한 줄기 부드러운 빛을 남겼다. 거친 바다의 고동이 전신선을 타고 달려와, 마침내 등대의 고요한 일상 속으로 부드럽게 스며든 순간이었다.",
+    "tags": [
+      "솔가지등대",
+      "월염전신수신종",
+      "월현전신망",
+      "유격",
+      "차탁"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-242",
+    "date": "2026-12-13",
+    "created_at": "2026-12-13T09:30:36+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-telegraph-bell",
+      "w-tech-wolhyentelelegraph",
+      "w-tech-wolyeom-teacup",
+      "w-culture-lantern",
+      "w-natur-black-shoal"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-060"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
