@@ -9517,5 +9517,48 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 지중선 (月染 地中線)",
+    "content": "솔가지 시의 전신주와 주요 거점 하부에 매설되어, '월염 접지함'과 해안 암반을 수평으로 잇는 월염 처리된 지하 동합금 매설선. 전신망에 조석 급변이나 검은 여울의 과잉 공명이 흘러들 때, 0.04도의 완충 유격을 초과하는 잔여 전하를 공중으로 방전시키는 대신 안전하게 지하로 유도하여 사구 해변의 젖은 암반으로 흘려보낸다. 지중선을 통과하는 은청색 전류는 지표면을 뚫고 나오지 않고 땅속 수맥과 흙의 입자를 미세하게 정돈하며, 비가 오거나 안개가 짙은 날에는 솔가지 시 보도블록 틈새로 서늘하고 투명한 은빛 이끼 같은 광학 잔상만을 잔잔하게 띄워 올린다. 이로써 전신망의 도심 구간은 낙뢰나 조석 폭주 시에도 전선이 끊어지거나 화재를 일으키지 않고, 검은 여울의 거대한 맥박을 솔가지 시의 대지 전체가 하나의 거대한 완충재처럼 품어 안을 수 있게 되었다.",
+    "tags": [
+      "월염",
+      "지중선",
+      "전신망",
+      "완충유격",
+      "접지",
+      "솔가지시"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-underground-line",
+      "category": "기술",
+      "name": "월염 지중선 (月染 地中線)",
+      "summary": "월염 접지함에서 사구 해변 암반으로 이어져 과잉 공명 전하를 대지로 흡수·순환시키는 지하 동합금 매설 선로.",
+      "details": "월염 처리된 고순도 동선에 석영 유제를 피복하여 지하 1.5미터 깊이에 매설한 특수 선로. 전신국과 중앙 시계탑 등 도심 주요 거점의 월염 접지함들과 연결되어 있으며, 0.04도 유격을 초과한 과부하 공명을 해안 모래톱과 지하 암반으로 무해하게 분산시킨다. 전류가 흐를 때 지표면에 은은한 냉기와 미세한 은청색 이슬을 맺히게 하는 특성이 있다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-247",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T09:33:25+00:00",
+    "type": "설정",
+    "characters": [
+      "serin",
+      "morgen",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-ground-box",
+      "w-tech-wolhyentelelegraph",
+      "w-tech-wolyeom-line-repeater",
+      "w-natur-coast",
+      "w-tech-wolyeom-underground-line"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
