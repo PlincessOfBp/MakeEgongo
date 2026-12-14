@@ -9477,5 +9477,45 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "대지에 스며든 0.04도",
+    "content": "솔가지 전신국 뒤란의 젖은 흙바닥 아래, 새로 매설된 '월염 접지함'의 석영 상판 위로 은청색 기포가 사르르 솟아올랐다. 검은 여울의 조석이 밀려들며 전신망에 가해진 순간적인 과부하 전하가 지상으로 튀지 않고, 0.04도의 유격을 지키며 차분하게 땅속으로 가라앉는 순간이었다. 모겐은 전신주 아래 쪼그려 앉아 지표면을 손바닥으로 가만히 짚었다. 차가운 흙 속에서 희미하게 울리는 미진은 쇳소리가 아닌, 마치 깊은 밤바다의 물결이 모래톱을 어루만지는 듯한 서늘하고 고요한 박동이었다. \"선로가 떨리지 않아, 세린. 접지함이 남은 틈새를 흙으로 흘려보내고 있어.\" 세린은 월광 굴절 안경을 밀어 올리며 접지함 측면의 석영 눈금판을 살폈다. 세 달 전 폭풍 다음 날 사구 해변의 모래밭에 흩뿌려져 있던 네 개의 차가운 월편이 떠올랐다. 거칠고 날카로운 파편으로 찾아와 도시를 뒤흔들던 바다의 맥박은, 이제 전신선과 찻잔을 거쳐 마침내 대지 속으로 안온하게 숨을 트고 있었다. 같은 시각 사구 해변 등대 망루에서 라잔은 등대 바닥을 타고 잔잔히 스며드는 흙의 고동을 느끼며 찻잔을 천천히 기울였다.",
+    "tags": [
+      "솔가지 연안",
+      "월염 접지함",
+      "월염 전신 중계기",
+      "세린",
+      "모겐",
+      "라잔",
+      "0.04도"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-246",
+    "date": "2026-12-14",
+    "created_at": "2026-12-14T06:01:01+00:00",
+    "type": "스토리",
+    "characters": [
+      "serin",
+      "morgen",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-ground-box",
+      "w-tech-wolyeom-line-repeater",
+      "w-tech-wolhyeon-backlash-gear",
+      "w-tech-wolyeom-teacup",
+      "w-hist-first-wolpyeon"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-061"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
