@@ -9597,5 +9597,47 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 지중 단자함 (月染 地中 端子函)",
+    "content": "월염 지중 단자함은 솔가지 전신국 뒤란의 월염 접지함에서 사구 해변의 월염 지중선으로 뻗어나가는 지하 분기점에 매설된 완충용 단자함이다. 검은 여울의 조석 급변으로 인해 유입되는 0.04도의 과잉 공명 전하가 암반으로 흘러들기 전, 은청색 이슬과 기포의 압력을 감압하고 선로의 부식을 점검할 수 있도록 두꺼운 석영 감시창과 가변 저항용 월사 패드가 내장되어 있다. 지상으로 드러난 황동제 맨홀 뚜껑 위에는 미세한 나선형 방전 홈이 파여 있어, 만조 시 땅속의 과잉 전하가 안전하게 대기로 흩어지며 은은한 푸른빛과 함께 서늘한 바다 내음을 머금은 미온의 김을 피워 올린다.",
+    "tags": [
+      "기술",
+      "월염",
+      "월염지중선",
+      "전신망",
+      "솔가지시"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-terminal-box",
+      "category": "기술",
+      "name": "월염 지중 단자함 (月染 地中 端子函)",
+      "summary": "월염 접지함과 사구 해변 지중선 사이의 지하 분기점에 매설되어, 0.04도 과잉 공명 전하를 감압하고 선로 상태를 점검하는 석영제 지하 단자함.",
+      "details": "솔가지 전신국과 사구 해변 암반 사이의 지하 배선망에 가설된 완충 장치. 내부에 월사 압축 패드와 석영 점검창을 갖추고 있어 지중선의 은청색 전하 흐름과 이슬 응축 상태를 지상에서 맨홀 뚜껑을 열지 않고도 감시창의 발광 잔상으로 확인할 수 있다. 만조나 급격한 해류 변동 시 지중선으로 쏠리는 과잉 부하를 가변적으로 분산시켜 전신망과 등대 차탁의 0.04도 평형을 유지해 주는 안전 기구다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-249",
+    "date": "2026-12-15",
+    "created_at": "2026-12-15T06:04:53+00:00",
+    "type": "설정",
+    "characters": [
+      "serin",
+      "morgen",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-ground-box",
+      "w-tech-wolyeom-underground-line",
+      "w-tech-wolyeom-line-repeater",
+      "w-tech-wolyeom-battery",
+      "w-tech-wolyeom-terminal-box"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
