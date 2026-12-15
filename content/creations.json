@@ -9560,5 +9560,42 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "모래톱에 피어난 푸른 숨결",
+    "content": "사구 해변의 밀물선 바로 위, 모겐과 라잔은 발밑 모래밭에서 사르르 올라오는 미세한 진동을 들이마셨다. 월염 접지함에서 시작되어 지하 암반 깊숙이 묻힌 월염 지중선이, 전신망의 과부하 전하를 대지로 차분하게 흡수·순환시키고 있는 현장이었다.\n\n두 달 전 폭풍 다음 날 새벽, 세린이 차갑고 예리한 월편 조각들을 손 베여가며 처음 줍던 그 모래밭은 더 이상 서늘한 어둠에 잠겨 있지 않았다. 지중선을 타고 내린 0.04도의 완충 유격 전하가 모래 알갱이 사이사이에 은청색 잔광을 피워 올리고 있었고, 발바닥을 통해 전해지는 온기는 바다의 거대한 맥박이 대지와 마침내 온전히 화해했음을 증명하고 있었다.\n\n\"차가운 조각으로 바다가 던졌던 질문이,\" 모겐은 배달 가방을 고쳐 메며 나지막이 웃었다. \"이제 모래밭 전체로 넓어져 온기 있게 숨을 쉬는군.\"\n\n라잔은 묵묵히 회중등 불빛을 낮추었다. 등대의 거대한 프레넬 렌즈 없이도, 사구 해변의 밤 모래는 바다의 대답을 머금은 채 스스로 은은하게 빛나고 있었다.",
+    "tags": [
+      "단편",
+      "솔가지연안",
+      "라잔",
+      "모겐",
+      "사구해변",
+      "월염지중선"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-248",
+    "date": "2026-12-15",
+    "created_at": "2026-12-15T00:01:12+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "morgen",
+      "serin"
+    ],
+    "world_settings": [
+      "w-geo-solgaji",
+      "w-natur-coast",
+      "w-tech-wolyeom-ground-box",
+      "w-tech-wolyeom-underground-line",
+      "w-hist-first-wolpyeon"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
