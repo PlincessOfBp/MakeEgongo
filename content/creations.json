@@ -9639,5 +9639,42 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "사구 아래 잠든 신호",
+    "content": "새벽 세 시, 사구 해변의 젖은 모래 밑에 매설된 월염 지중 단자함 상판 위로 차가운 은청색 이슬이 사르르 차올랐다. 모겐은 전신주 끝에서 해변으로 길게 뻗은 선로의 궤적을 쫓아 사구 입구에 무릎을 꿇었다. 두 달 전 폭풍우가 몰아친 다음 날 새벽, 세린과 라잔이 서리 덮인 모래밭에서 첫 번째 월편 조각들을 주워 올렸던 바로 그 자리였다.\n\n세린은 월광 굴절 안경을 콧등 위로 올린 채 단자함 석영 눈금판을 살폈다. 도시의 시계탑과 전신망에서 흘러내려 온 0.04도의 유격 전하가 지중선을 타고 대지로 환원될 때마다, 모래알 사이로 은백색 잔광이 마치 얕은 조수처럼 잔잔히 파동쳤다. 라잔은 묵묵히 보온통을 열어 모겐과 세린의 잔에 온기가 피어오르는 차를 따라주었다. 파도가 밀려들고 쓸려 나가는 소리 사이로, 땅속 깊은 곳에서 바다의 숨결이 안온하게 순환하고 있었다. 첫 폭풍이 남겼던 차가운 파편의 상처는 비로소 솔가지 연안의 부드러운 대지 속에서 하나의 완결된 호흡이 되어 잠들고 있었다.",
+    "tags": [
+      "솔가지연안",
+      "사구해변",
+      "월염지중단자함",
+      "라잔",
+      "세린",
+      "모겐"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-250",
+    "date": "2026-12-16",
+    "created_at": "2026-12-16T18:30:51+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-geo-solgaji",
+      "w-natur-coast",
+      "w-tech-wolyeom-terminal-box",
+      "w-tech-wolyeom-underground-line",
+      "w-hist-first-wolpyeon"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
