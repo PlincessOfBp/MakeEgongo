@@ -9746,5 +9746,48 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 환류정 (月染 還流井)",
+    "content": "월염 지중선이 솔가지 사구 해변의 해저 암반층과 맞닿는 종단에 매설된 심도 환류 시설이다. 도심 전신망과 등대 차탁, 그리고 지중 단자함을 거치며 감압된 0.04도의 잉여 공명 전하를 바닷물과 조간대 암반으로 안전하게 방출·순환시키는 역할을 한다.\n\n지하 십여 척 깊이의 암반을 뚫고 설치된 우물 형태의 석영 원통 내부에는 월염 처리된 나선형 동합금 극판이 층층이 채워져 있다. 만조 시 바닷물이 침투하면 나선판 사이로 은청색 기포가 발생하며 전하가 서늘한 조류의 품으로 자연스럽게 용해되고, 간조 시에는 젖은 모래알과 암반 틈새로 미세한 발광 수맥을 형성해 검은 여울의 본류로 되돌아간다. 이로써 전신망에 가해지는 조석 맥동의 과잉 진동이 지상에 잔류하지 않고 완벽한 원환을 이루며 바다로 환류된다.",
+    "tags": [
+      "월염",
+      "환류정",
+      "사구해변",
+      "지중선",
+      "동기화",
+      "순환"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-return-well",
+      "category": "기술",
+      "name": "월염 환류정 (月染 還流井)",
+      "summary": "월염 지중선 종단에 가설되어 0.04도의 잉여 공명 전하를 사구 해변 암반과 조석수로 방출해 검은 여울로 되돌리는 심도 석영 환류 시설.",
+      "details": "솔가지 사구 해변의 조간대 암반 깊숙이 매설된 원통형 환류 장치. 내부에는 월염 나선 동판과 석영 완충재가 결합되어 있어, 지중 단자함을 거쳐 내려온 잉여 전하가 밀물과 썰물의 순환을 타고 검은 여울 해저로 되돌아갈 수 있도록 돕는다. 과잉 신호가 지상이나 전신선에 쌓이지 않고 온전한 순환 고리를 형성하게 만드는 월현 전신망의 최종 방전 지점이다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-253",
+    "date": "2026-12-17",
+    "created_at": "2026-12-17T18:05:00+00:00",
+    "type": "설정",
+    "characters": [
+      "serin",
+      "rajan",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-underground-line",
+      "w-tech-wolyeom-terminal-box",
+      "w-natur-coast",
+      "w-natur-black-shoal",
+      "w-tech-wolyeom-return-well"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]

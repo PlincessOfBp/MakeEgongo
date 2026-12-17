@@ -1247,6 +1247,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-return-well",
+      "category": "기술",
+      "name": "월염 환류정 (月染 還流井)",
+      "summary": "월염 지중선 종단에 가설되어 0.04도의 잉여 공명 전하를 사구 해변 암반과 조석수로 방출해 검은 여울로 되돌리는 심도 석영 환류 시설.",
+      "details": "솔가지 사구 해변의 조간대 암반 깊숙이 매설된 원통형 환류 장치. 내부에는 월염 나선 동판과 석영 완충재가 결합되어 있어, 지중 단자함을 거쳐 내려온 잉여 전하가 밀물과 썰물의 순환을 타고 검은 여울 해저로 되돌아갈 수 있도록 돕는다. 과잉 신호가 지상이나 전신선에 쌓이지 않고 온전한 순환 고리를 형성하게 만드는 월현 전신망의 최종 방전 지점이다.",
+      "created": "2026-12-17",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
