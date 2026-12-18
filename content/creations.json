@@ -9823,5 +9823,46 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 환류 지침계 (月染 還流 指針計)",
+    "content": "'월염 환류 지침계'는 사구 해변에 가설된 월염 환류정(月染 還流井)의 석영 상판 중앙에 장착된 정밀 계측 장치다. 지중선을 거쳐 사구 암반과 검은 여울 바닷속으로 환류되는 0.04도의 잉여 공명 전하가 정(井) 내부를 통과할 때, 하단에 채워진 월염 응축수와 석영 감응 바늘의 마찰을 통해 방출 속도와 유격 유지율을 실시간으로 시각화한다.\n\n지침계의 은청색 바늘이 0.04도 눈금 범위를 벗어나지 않고 수면 위에 잔잔한 원형 파문을 그릴 때, 지상 전신망에서 밀려난 잉여 파동이 해저 침전 치차로 손실 없이 안온하게 되돌아가고 있음을 뜻한다. 세린이 고안하고 모겐과 라잔이 사구 해변 현장에 설치 및 조율하여, 바다와 도시 사이의 기계적 순환 고리가 미세하게 무너지는 것을 감시하는 마지막 정점 역할을 담당한다.",
+    "tags": [
+      "월염",
+      "환류정",
+      "솔가지연안",
+      "등대",
+      "월현전신망"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-reflux-gauge",
+      "category": "기술",
+      "name": "월염 환류 지침계 (月染 還流 指針計)",
+      "summary": "월염 환류정을 거쳐 검은 여울로 되돌아가는 0.04도 잉여 공명 전하의 환류 속도와 방출 정밀도를 석영 바늘과 수면 파문으로 계측하는 장치.",
+      "details": "사구 해변 암반 끝자락에 매설된 월염 환류정 상부에 설치된 공명 계측 기구. 지중선에서 흘러든 0.04도의 과잉 전하가 조석수와 반응하며 검은 여울로 리턴할 때, 석영 감응 바늘이 응축수 수면 위에 그리는 은청색 파문을 통해 환류 상태가 안전 범위를 유지하는지 현장에서 판별한다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-255",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T02:31:22+00:00",
+    "type": "설정",
+    "characters": [
+      "serin",
+      "morgen",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-return-well",
+      "w-tech-wolyeom-underground-line",
+      "w-tech-backlash-wedge",
+      "w-tech-wolyeom-reflux-gauge"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
