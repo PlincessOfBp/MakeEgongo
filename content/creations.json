@@ -9904,5 +9904,49 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 환류 부표 (月染 還流 浮標)",
+    "content": "월염 환류정에서 사구 해변 암반을 거쳐 검은 여울로 방출되는 0.04도의 잉여 공명 전하가 바닷물과 만나는 지점에 계류된 특수 해상 부표. 내부에는 석영 축광구와 미세 월염 청동 타종 기구가 안치되어 있어, 지상에서 내려온 잉여 진동이 해저로 안전하게 흩어질 때마다 은청색 잔광을 깜빡이며 맑고 둔탁한 수중 공명음을 울린다. 등대 망루의 라잔은 이 부표의 점멸 박자를 통해 환류선로의 이상 유무를 육안으로 살피며, 검은 여울로 되돌아가는 바다의 호흡이 막힘없이 순환하고 있음을 확인한다.",
+    "tags": [
+      "설정",
+      "솔가지연안",
+      "월편",
+      "월염",
+      "월염환류부표",
+      "등대",
+      "사구해변"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-reflux-buoy",
+      "category": "기술",
+      "name": "월염 환류 부표 (月染 還流 浮標)",
+      "summary": "월염 환류정에서 방출된 0.04도의 잉여 공명 전하가 조석수와 닿는 사구 해변 앞바다 암초에 계류되어, 환류 상태를 은청색 섬광과 나지막한 종명으로 수평선에 표식하는 해상 완충 계류 기구.",
+      "details": "석영 축광구와 월염 청동 타종 기구가 내장된 소형 해상 부표로, 환류정을 통과해 사구 해변 암반에서 검은 여울로 흘러드는 미세 공명 전하를 감지해 작동한다. 잉여 전하가 바닷물 속으로 안전하게 순환·흡수될 때마다 부표 상부의 석영 돔이 은청색으로 부드럽게 점멸하며, 수중 추의 진동이 청동 종을 울려 짙은 밤안개 속에서도 등대 망루의 라잔과 시내 전신국의 모겐이 육안과 청각으로 순환의 완성을 확인하도록 돕는다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-257",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T13:02:01+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-return-well",
+      "w-tech-wolyeom-reflux-gauge",
+      "w-natur-black-shoal",
+      "w-geo-solgaji",
+      "w-tech-wolyeom-reflux-buoy"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
