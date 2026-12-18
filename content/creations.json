@@ -9864,5 +9864,45 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "바늘 끝이 가리킨 수평선",
+    "content": "사구 해변 암반 틈에 세워진 '월염 환류정' 상단에서, 세린이 새로 물려둔 '월염 환류 지침계'의 석영 바늘이 잔잔한 수면 위를 미끄러졌다. 썰물이 물러가고 먼바다 검은 여울의 조석이 밀려들 때마다, 지침계 바늘은 서늘한 은청색 호를 그리며 0.04도의 유격 눈금을 정확히 짚어냈다. 도심 전신망과 등대 차탁을 거쳐 지중선으로 스며든 잉여 전하가, 아무런 마찰음 없이 바닷물 속으로 녹아들어 검은 여울로 환류되는 속도였다. 모겐은 바위에 웅크려 앉아 지침계 수면을 들여다보며 입김을 불었다. \"바늘이 바다 쪽으로만 기울어. 도심 쪽으로는 단 한 방울의 거친 파문도 되돌아오지 않는군.\" 세린은 석영 안경 너머로 지침계에 맺힌 미세한 은청색 파문을 월빛 수첩에 차분히 옮겨 적었다. \"0.04도의 숨결이 완전히 순환하고 있어요. 바다가 빌려준 시간을, 우리가 고스란히 정돈해서 바다 밑바닥으로 되돌려 보내는 중이에요.\" 등대 난간에서 이 광경을 묵묵히 굽어보던 라잔은, 서리투광기 불빛이 환류정 수면을 비추는 각도를 살짝 낮추었다. 석 달 전 사구 해변의 차가운 파편에서 시작되었던 불안한 진동은, 이제 지침계의 나지막한 떨림 속에서 완벽한 원을 그리며 제 고향인 심해로 돌아가고 있었다.",
+    "tags": [
+      "월염 환류 지침계",
+      "월염 환류정",
+      "검은 여울",
+      "0.04도",
+      "사구 해변",
+      "라잔",
+      "세린",
+      "모겐"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-256",
+    "date": "2026-12-18",
+    "created_at": "2026-12-18T09:30:38+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-reflux-gauge",
+      "w-tech-wolyeom-return-well",
+      "w-tech-wolyeom-underground-line",
+      "w-natur-black-shoal",
+      "w-tech-wolhyeon-backlash-gear",
+      "w-natur-coast"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
