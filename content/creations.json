@@ -10033,5 +10033,42 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "수평선 너머로 닫힌 고리",
+    "content": "솔가지 등대 망루의 칼바람 속에서, 세린은 월염 환류 관측경의 석영 접안경에서 천천히 눈을 뗐다. 암초 위에 계류된 월염 환류 부표가 뿜어낸 마지막 은청색 섬광이 수평선 너머 검은 여울의 어둠 속으로 완전히 녹아들고 있었다. \"바다로 전부 돌아갔어요.\" 세린의 입김이 서리처럼 하얗게 흩어졌다. 석영 안경 너머 비친 바다는 더 이상 맹렬하게 쇳소리를 내지 않았고, 등대 기초를 때리는 파도 소리는 정갈한 시계의 초침처럼 규칙적인 숨을 고르고 있었다. 뒤따라 올라온 모겐이 코트 깃을 여미며 망루 난간에 기댔다. \"전신국 옥상에서도, 시내 증기 배관에서도 전하의 떨림이 완전히 멎었어. 검은 여울에서 솟구쳤던 그 거대한 동력이 도시를 한 바퀴 돌아 제자리로 돌아간 거야.\" 라잔은 관측경의 황동 커버를 차분히 덮으며 온기가 남은 보온병 뚜껑을 열었다. 김이 피어오르는 찻잔을 든 세 사람의 시선이 사구 해변의 쓸쓸한 백사장으로 닿았다. 석 달 전 새벽, 폭풍이 남기고 간 네 개의 차가운 월편을 주워 올렸던 그 해변 위로, 이제는 검은 여울이 바쳐 든 고요하고 안온한 파도가 부드럽게 밀려들고 있었다.",
+    "tags": [
+      "솔가지등대",
+      "월염환류",
+      "검은여울",
+      "완결된순환",
+      "등대차"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-260",
+    "date": "2026-12-19",
+    "created_at": "2026-12-19T06:02:13+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-geo-solgaji",
+      "w-tech-wolyeom-reflux-scope",
+      "w-tech-wolyeom-reflux-buoy",
+      "w-tech-wolyeom-return-well",
+      "w-natur-black-shoal",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
