@@ -10182,5 +10182,40 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "비어 있는 잔의 온기",
+    "content": "솔가지 등대 1층의 탁자 위, 세 개의 월염 찻잔이 나란히 비워진 채 아침 볕을 받고 있었다. 찻물은 모두 목을 타고 넘어갔지만, 백자 잔 밑바닥에는 은청색의 둥근 테두리가 가늘게 남아 있었다. 세린은 외투 깃을 여미며 잔을 가만히 들여다보았다. 물기가 말라가는데도 검은 여울의 0.04도 유격이 남긴 잔잔한 동심원은 지워지지 않고 석판의 결처럼 정갈하게 굳어가고 있었다. \"차를 다 마셔도 바다는 그대로 남아 있네요.\" 모겐이 등대 문턱에 기대어 담배를 물다 말고 씩 웃었다. \"비워야 채우는 법이지. 오늘 밤에도 검은 여울은 돌 테고, 우린 또 차를 끓일 테니까.\" 라잔은 월염 다건으로 식은 다반의 모서리를 쓸어내리며 창밖의 바다를 보았다. 거대한 톱니와 전신망을 거쳐 수평선 너머로 닫힌 순환은, 결코 무언가를 소모해 없애는 것이 아니라 이렇듯 차분한 흔적 하나를 남겨두는 일이었다. 세 사람은 말을 아낀 채 각자의 하루로 걸어 나갈 채비를 마쳤다.",
+    "tags": [
+      "등대",
+      "월염찻잔",
+      "일상",
+      "여운",
+      "순환"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-264",
+    "date": "2026-12-20",
+    "created_at": "2026-12-20T02:31:52+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teacup",
+      "w-tech-wolyeom-cloth",
+      "w-culture-lantern",
+      "w-natur-black-shoal"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
