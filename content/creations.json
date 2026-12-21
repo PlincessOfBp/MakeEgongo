@@ -10360,5 +10360,43 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "새벽 네 시 삼십팔 분의 숨고르기",
+    "content": "새벽 네 시 삼십팔 분. 솔가지 시의 모든 초침이 바다의 조석과 포개어지는 순간이 찾아왔지만, 등대 1층 기계실은 기묘할 만큼 맑은 정적에 싸여 있었다.\n\n월현 유격차의 톱니 사이에 물린 유격 쐐기는 0.04도의 틈새를 안온하게 품어 안았고, 과압 배기종은 요란한 쇳소리 대신 한숨처럼 나지막한 풍경 소리만을 안개 너머로 흩뿌렸다. 지중선을 타고 사구 해변 앞바다로 되돌아간 과잉 전하는 먼 환류 부표에서 은청색 섬광으로 사르르 녹아내렸다. 전선을 찢을 듯 날뛰던 검은 여울의 거친 맥박이 온전한 하나의 호흡으로 둥글게 닫힌 것이다.\n\n세린은 석영 안경을 벗어 가만히 셔츠 깃에 걸었다. 모겐은 전신 테이프를 거두어 주머니에 넣으며 기지개를 켰다. 라잔은 월염 다로 위에서 은근하게 데워진 월염 찻주전자를 들어, 식지 않은 세 개의 찻잔에 차를 나누어 채웠다. 백자 찻잔 수면에 떠오른 은청색 잔물결은 더 이상 흔들리지 않고 거울처럼 잔잔했다.\n\n\"바다가 잠시 숨을 고르는군.\" 라잔의 낮은 목소리가 새벽의 정적 속으로 나직하게 스며들었다. 석 달 전 손을 베일 듯 차가웠던 네 조각의 월편은, 마침내 도시와 바다의 온기 어린 여운 속에서 편안하게 숨을 쉬고 있었다.",
+    "tags": [
+      "등대",
+      "새벽네시삼십팔분",
+      "정적",
+      "차한잔",
+      "월염",
+      "안온함"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-269",
+    "date": "2026-12-21",
+    "created_at": "2026-12-21T18:01:36+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolhyeon-backlash-gear",
+      "w-tech-backlash-wedge",
+      "w-tech-wolyeom-reflux-buoy",
+      "w-tech-wolyeom-teapot",
+      "w-tech-wolyeom-teacup",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
