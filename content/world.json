@@ -1291,6 +1291,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-reflux-case",
+      "category": "기술",
+      "name": "월염 환류 표본함 (月染 還流 標本函)",
+      "summary": "월염 환류 부표 인근에서 수집한 해수와 월사 침전물을 담아 0.04도 전하의 해양 안정화 상태를 관측하는 석영 표본 용기.",
+      "details": "환류 부표를 통해 바다로 방출된 과잉 공명 전하가 조석수와 반응해 형성한 미세한 은청색 침전물을 원형 그대로 보존하는 이중 밀폐 석영 용기. 내부에 도포된 월염 동박 막이 외부 빛과 열을 차단해 표본 내 액체가 검은 여울의 본래 조석 주기와 0.04도의 완충 유격을 그대로 재현하게 만든다.",
+      "created": "2026-12-22",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
