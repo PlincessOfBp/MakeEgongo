@@ -10439,5 +10439,41 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "표본함이 건네는 고요",
+    "content": "등대 1층 차탁의 한쪽 구석, '월염 환류 표본함'의 투명한 석영 용기 안에서 미세한 해수와 월사 침전물이 0.04도의 유격을 그리며 잔잔하게 엉켜 있었다. 세린은 석영 안경을 고쳐 쓰며 표본함 벽면에 맺힌 이슬방울의 농도를 월빛 수첩에 차분히 옮겨 적었다. \"환류 부표가 수평선 너머에서 보내온 해수의 안정화 상태가 이 작은 함 속에서 완벽하게 유지되고 있네요.\" 모겐은 배달 가방을 내려놓으며 표본함의 석영 림을 손가락 끝으로 가만히 쓸어보았다. 바다와 대지, 그리고 전신선을 돌며 모든 과잉 전하를 털어낸 검은 여울의 물결이 이제 이 아담한 석영 용기 안에서 가장 평온한 휴식을 맞이하고 있었다. 라잔은 월염 다로에서 온기를 머금은 찻주전자를 들어 세 사람의 찻잔에 조용히 차를 채웠다. 찻물 수면에 피어오르는 은청색 파문은 표본함의 침전 궤적과 조금의 오차도 없이 맞물려, 솔가지 연안의 겨울 밤을 온화하게 감싸 안았다.",
+    "tags": [
+      "월염 환류 표본함",
+      "차탁",
+      "환류",
+      "등대",
+      "정적"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-271",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T06:01:20+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-reflux-case",
+      "w-tech-wolyeom-teapot",
+      "w-tech-wolyeom-teacup"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-066"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
