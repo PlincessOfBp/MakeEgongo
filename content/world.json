@@ -1302,6 +1302,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-purification-tank",
+      "category": "기술",
+      "name": "월염 환류 정화조",
+      "summary": "환류정을 거쳐 검은 여울로 되돌아가는 과잉 전하와 미세 월사 유제를 최종 여과하는 석영제 정화 시설.",
+      "details": "월염 환류정 종단과 사구 해변 암반 사이에 매설되어 있으며, 다공성 동관 구조를 통해 0.04도의 잉여 공명 전하를 완충하고 맑은 물빛의 정화음을 내며 해양 환경을 보호한다.",
+      "created": "2026-12-22",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }

@@ -10475,5 +10475,46 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 환류 정화조",
+    "content": "솔가지 시의 하수 관로가 사구 해변의 암반 지대와 만나는 지하 종단에 설치된 대형 석영제 정화 시설. 환류정을 거쳐 검은 여울로 되돌아가기 직전의 0.04도 잉여 공명 전하와 미세 월사 유제를 최종적으로 걸러내어, 해양 생태계에 불필요한 전하적 충격을 완벽하게 차단하는 역할을 한다. 정화조 내부벽은 월염 처리된 다공성 동관들로 엮여 있어, 통과하는 유체 속의 서늘한 은청색 잔광을 맑은 물빛으로 환원시키며 은은한 정화음을 울린다.",
+    "tags": [
+      "기술",
+      "월염 환류 정화조",
+      "환류정",
+      "사구 해변",
+      "정화"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-purification-tank",
+      "category": "기술",
+      "name": "월염 환류 정화조",
+      "summary": "환류정을 거쳐 검은 여울로 되돌아가는 과잉 전하와 미세 월사 유제를 최종 여과하는 석영제 정화 시설.",
+      "details": "월염 환류정 종단과 사구 해변 암반 사이에 매설되어 있으며, 다공성 동관 구조를 통해 0.04도의 잉여 공명 전하를 완충하고 맑은 물빛의 정화음을 내며 해양 환경을 보호한다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-272",
+    "date": "2026-12-22",
+    "created_at": "2026-12-22T09:35:39+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-return-well",
+      "w-natur-coast",
+      "w-tech-wolyeom-reflux-gauge",
+      "w-tech-wolyeom-purification-tank"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
