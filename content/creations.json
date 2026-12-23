@@ -10516,5 +10516,41 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "정화조 위에 내린 서늘한 볕",
+    "content": "솔가지 등대 하부 암반 틈새, 새로 준공된 월염 환류 정화조의 석영 여과판 위로 겨울 아침의 비스듬한 햇볕이 들이쳤다. 지중선과 환류정을 거쳐 흘러든 미세 월사 유제는 다공성 석영 층을 통과하며 거친 기포를 모두 덜어내고, 티 없이 맑은 은청색 빗물처럼 조석수로 스며들었다. 모겐은 정화조 측면의 석영 점검창을 들여다보며 배달 가방을 고쳐 멨다. \"전신선에서 튀던 그 사나운 전하들이 거짓말처럼 맑은 물빛으로 걸러져 나가네.\" 세린은 월광 굴절 안경을 쓴 채 여과판 표면에 가라앉은 초저주파 잔여 미립자의 결을 살폈다. 0.04도의 유격을 지나 바다로 되돌아가는 흐름에는 어떤 마찰음도, 과열된 전압도 남아있지 않았다. 등대 난간에서 내려온 라잔은 온기가 피어오르는 보온병을 열어 맑은 차 한 잔을 둘에게 건넸다. 석 달 전 사구 해변을 뒤흔들었던 차가운 파편의 폭풍은, 이제 가장 투명한 순환이 되어 솔가지 앞바다의 품으로 온전히 가라앉고 있었다.",
+    "tags": [
+      "솔가지연안",
+      "단편",
+      "정화조",
+      "월염",
+      "환류",
+      "차한잔"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-273",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T00:31:24+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-purification-tank",
+      "w-tech-wolyeom-reflux-buoy",
+      "w-tech-wolglass",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
