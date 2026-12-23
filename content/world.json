@@ -1313,6 +1313,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-tea-purifier",
+      "category": "기술",
+      "name": "월염 찻물 정수기",
+      "summary": "환류 정화조의 원리를 축소해 등대 차탁에서 맑은 공명수를 정제하는 소형 정수 장치.",
+      "details": "환류 정화조의 석영 필터와 유격 쐐기 구조를 응용하여, 찻주전자에 주입되는 물의 조석 공명 오차를 0.04도로 고정하고 미세한 월사 입자를 완벽히 걸러내는 은청색 청동제 소형 정수기.",
+      "created": "2026-12-23",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }

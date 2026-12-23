@@ -10589,5 +10589,44 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 찻물 정수기",
+    "content": "월염 환류 정화조의 이중 석영 필터 구조를 소형화하여, 등대 1층의 차탁 위에서 다구들과 연동하도록 고안한 장치. 검은 여울의 정화된 순환수를 끌어와 찻물을 끓일 때의 미세한 불순물과 잔류 월사 입자를 걸러내며, 0.04도의 완충 유격을 거친 맑고 부드러운 온기를 찻주전자에 오래도록 머물게 한다.",
+    "tags": [
+      "기술",
+      "다구",
+      "정화",
+      "월염"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-tea-purifier",
+      "category": "기술",
+      "name": "월염 찻물 정수기",
+      "summary": "환류 정화조의 원리를 축소해 등대 차탁에서 맑은 공명수를 정제하는 소형 정수 장치.",
+      "details": "환류 정화조의 석영 필터와 유격 쐐기 구조를 응용하여, 찻주전자에 주입되는 물의 조석 공명 오차를 0.04도로 고정하고 미세한 월사 입자를 완벽히 걸러내는 은청색 청동제 소형 정수기."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-275",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T06:02:46+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-purification-tank",
+      "w-tech-wolyeom-teapot",
+      "w-tech-wolyeom-tea-purifier"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
