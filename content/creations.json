@@ -10628,5 +10628,38 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "정화조의 맑은 거품",
+    "content": "솔가지 전신국 뒤란의 환류 정화조 배출구 아래에서, 세린은 맑게 걸러진 물방울이 튀어 오르는 소리를 가만히 들었다. 석 달 전 사구 해변의 거친 모래밭에서 처음 주웠던 차가운 파편들이, 전신선과 시계탑을 거쳐 대지를 타고 이 지하의 석영 필터까지 흘러와 마침내 순수한 물로 되돌아간 것이다. 모겐은 정화조 측면에 손을 얹으며 나지막이 웃었다. \"이 물이라면, 검은 여울로 흘러가도 톱니를 흔들 일이 없겠어.\" 라잔은 등대에서 가져온 월염 찻주전자의 뚜껑을 열어 정화조의 맑은 물을 살짝 떠보았다. 차가운 월편의 폭풍은 끝났고, 바다와 도시는 이제 가장 안온한 호흡을 나누고 있었다.",
+    "tags": [
+      "정화조",
+      "월염 찻물 정수기",
+      "순환",
+      "솔가지 연안"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-276",
+    "date": "2026-12-23",
+    "created_at": "2026-12-23T10:30:57+00:00",
+    "type": "단편",
+    "characters": [
+      "serin",
+      "morgen",
+      "rajan"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-purification-tank",
+      "w-tech-wolyeom-tea-purifier",
+      "w-natur-black-shoal"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
