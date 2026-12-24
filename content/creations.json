@@ -10661,5 +10661,36 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "맑은 잔류의 아침",
+    "content": "솔가지 전신국 뒤란의 맑아진 정화조 배출구에서 흘러넘친 물은 좁은 수로를 따라 사구 해변의 모래톱으로 부드럽게 스며들었다. 월염 환류 정화조를 거치며 모든 과잉 전하와 월사 유제가 말끔히 걸러진 자리에는, 날카롭고 차가운 파편의 흔적 대신 오직 미세한 온기와 은청색 잔광만이 옅게 피어올랐다. 새벽 배달을 마치고 전신국 담벼락에 기대어 선 모겐은 손끝으로 맑아진 수로의 물을 가만히 찍어 맛보았다. 쇳내나 짠맛 대신, 등대 찻잔에서 우러나던 은은한 찻잎의 향기가 서늘하게 감돌았다. '이젠 바다도 우리처럼 편안히 차를 마신 셈이네.' 모겐의 낮고 따뜻한 혼잣말 위로, 사구 해변의 젖은 모래가 아침 햇살을 받아 안온한 은빛으로 잔잔하게 빛났다.",
+    "tags": [
+      "단편",
+      "정화조",
+      "사구해변",
+      "모겐",
+      "솔가지연안"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-277",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T06:00:58+00:00",
+    "type": "단편",
+    "characters": [
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-purification-tank",
+      "w-natur-coast"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
