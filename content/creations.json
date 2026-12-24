@@ -10733,5 +10733,44 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "수반에 맺힌 정적의 결",
+    "content": "등대 1층 차탁 모퉁이, 석영으로 깎아낸 '월염 수반' 위로 정수기를 거친 맑은 정제수가 가득 채워졌다. 세린은 월광 굴절 안경을 살며시 내려놓고 수면의 수평선에 눈높이를 맞췄다. 은청색 잔류 전하가 완전히 사그라든 투명한 수면은 흔들림 없이 차분하여, 검은 여울의 초저주파나 도심 전신선의 미진에조차 더는 미동도 하지 않았다. 모겐은 수반 곁에 쪼그려 앉아 손가락 끝으로 석영 테두리를 살짝 문질렀다. 찌르르하던 과부하 공명음 대신, 맑고 정갈한 밤바람 소리만이 찻상 주변을 조용히 메웠다. 라잔은 정제수로 채운 월염 찻주전자를 다로 위에 올리며 차분한 목소리로 중얼거렸다. \"바다가 던진 거친 질문에 온 도시가 대답을 마치고, 마침내 물 한 대접의 정적으로 안착했군.\" 석 달 전 사구 해변의 폭풍과 전신망의 소란을 거쳐 온 시간들이, 차탁 위 정결한 수반 속에서 비로소 완전한 평형을 이루고 있었다.",
+    "tags": [
+      "스토리",
+      "라잔",
+      "세린",
+      "모겐",
+      "월염수반",
+      "솔가지등대",
+      "평형"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-279",
+    "date": "2026-12-24",
+    "created_at": "2026-12-24T13:01:09+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-water-basin",
+      "w-tech-wolyeom-tea-purifier",
+      "w-culture-lantern",
+      "w-tech-wolyeom-teapot"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-068"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
