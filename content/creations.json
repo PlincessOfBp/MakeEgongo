@@ -10848,5 +10848,46 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 다석 (月染 茶石)",
+    "content": "솔가지 등대 1층 차탁 모퉁이에는 월염 수반과 찻잔 곁에 묵묵히 놓이는 작은 석영 결정인 '월염 다석(月染 茶石)'이 자리한다. 월염 찻물 정수기와 수반을 거쳐 완전히 여과된 맑은 물과 찻자리의 공명이 완벽한 평형을 이룰 때, 이 작은 석영 차돌 안쪽에 감돌던 은청색 결은 미동도 없이 고요하고 투명하게 빛을 삼킨다. 검은 여울 해저의 초저주파부터 도심 전신선의 0.04도 유격에 이르기까지, 바다와 지상 사이의 모든 소란이 찻상 위의 정적으로 안착했음을 시각적으로 보여주는 등대 찻자리의 마지막 기물이다.",
+    "tags": [
+      "설정",
+      "월염다석",
+      "등대차탁",
+      "솔가지연안",
+      "정적"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-teastone",
+      "category": "기술",
+      "name": "월염 다석 (月染 茶石)",
+      "summary": "월염 수반과 다반 모퉁이에 얹어놓아 잔여 미세 공명을 흡수하고 찻자리의 평형 상태를 시각적으로 보여주는 석영제 완충 차돌.",
+      "details": "월염 찻물 정수기와 수반을 거친 정제수 곁에 배치하는 소형 석영 결정. 검은 여울의 맥박과 솔가지 시의 일상이 완전히 평형을 이룰 때, 다석 안쪽의 은청색 결이 파문 없이 맑고 고요하게 투명해진다. 차탁 위의 공명이 한 뼘의 미진도 없이 안착했음을 시각적으로 증명하는 등대 찻자리의 마지막 완충 기물이다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-282",
+    "date": "2026-12-26",
+    "created_at": "2026-12-26T13:36:01+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-water-basin",
+      "w-tech-wolyeom-tea-purifier",
+      "w-tech-wolyeom-teatray",
+      "w-tech-wolyeom-teastone"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
