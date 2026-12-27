@@ -11114,5 +11114,44 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "방전된 잔향 끝의 온기",
+    "content": "새벽 네 시 삼십팔 분, 등대 1층 차탁 위에서 세린은 은청색 광채를 머금은 '월염 다석 조율자'를 가만히 집어 들었다. 석영 촉 조율 집게의 끝이 '월염 다석'의 모서리에 부드럽게 닿자, 미세하게 떨리던 조석 잔류 공명이 찌르르하는 맑은 소리와 함께 청동 집게를 타고 '월염 다석 보관장' 안쪽으로 안온하게 방전되었다. 다석 표면을 떠돌던 미세한 0.04도의 유격 잔향이 완벽히 정돈되어 가라앉자, 차탁 위에는 어떤 소음도 남지 않았다. 모겐은 전신국 배달 가방 끈을 놓은 채 덧창 밖 수평선을 바라보았다. 석 달 전 사구 해변에서 손 베일 듯 차갑게 흩어져 있던 네 개의 월편이, 시계탑의 톱니와 전신선의 이슬을 거쳐 이 작은 차돌 위에서 비로소 완전한 평온에 도달해 있었다. 라잔은 식지 않은 찻주전자를 들어 세 사람의 잔에 차를 가득 채웠다. 등대의 밤을 지키던 차 한 잔의 온기가 마침내 안온한 정적 속에 짙게 피어올랐다.",
+    "tags": [
+      "솔가지 연안",
+      "라잔",
+      "세린",
+      "모겐",
+      "월염 다석 조율자",
+      "월염 다석",
+      "등대 차 한 잔의 시간"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-289",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T18:02:33+00:00",
+    "type": "스토리",
+    "characters": [
+      "serin",
+      "rajan",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teastone-tuner",
+      "w-tech-wolyeom-teastone",
+      "w-tech-wolyeom-teastone-box",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-071"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
