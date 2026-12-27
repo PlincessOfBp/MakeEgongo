@@ -11080,5 +11080,39 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "집게 끝에 찍히는 잔향",
+    "content": "세린은 콧등 위로 월광 굴절 안경을 살며시 밀어 올리며 찻상 곁에 놓인 '월염 다석 조율자'를 쥐었다. 석영 촉이 달린 은청색 청동 집게가 월염 다석의 미세한 굴곡을 가볍게 감싸 쥐는 순간, 찌르르하는 나지막한 공명음과 함께 돌에 쌓여 있던 0.04도의 잔류 과압이 집게 끝을 타고 서늘한 푸른 기포로 스르르 흘러나왔다.\n\n세 달 전 폭풍 속 사구 해변을 뒤흔들고 도심 전신망과 시계탑을 거쳐 온 검은 여울의 초저주파는, 이제 이 가느다란 집게 끝에서 미세한 서리 결정으로 흩어지며 완벽히 정돈되고 있었다. 방전을 마친 다석은 어떤 마찰음도 남기지 않은 채 '월염 다석 보관장'의 석영 홈으로 부드럽게 돌아갔다.\n\n\"이제 차돌의 숨결도 완전히 조율됐네요, 라잔 씨.\"\n\n세린의 나지막한 속삭임에, 라잔은 은근한 온기가 머무는 월염 다로에서 찻주전자를 들어 백자 잔에 차를 맑게 채웠다. 등대 창밖으로 수평선 너머의 밤바다가 밀려왔다 밀려가는 고요한 박자에 맞춰, 차탁 위에는 오직 안온한 김만이 피어오르고 있었다.",
+    "tags": [
+      "라잔",
+      "세린",
+      "월염다석조율자",
+      "월염다석",
+      "등대차한잔의시간"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-288",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T14:03:03+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teastone-tuner",
+      "w-tech-wolyeom-teastone",
+      "w-tech-wolyeom-teastone-box",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
