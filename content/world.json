@@ -1346,6 +1346,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-teastone-box",
+      "category": "기술",
+      "name": "월염 다석 보관장",
+      "summary": "월염 다석을 정돈하고 잔여 공명을 보존하기 위한 석영제 소형 보관함",
+      "details": "월염 다석들이 찻자리가 끝난 뒤에도 미세한 공명을 유지하며 서로 부딪쳐 흠집이 나지 않도록 석영 홈과 완충 림을 촘촘히 엮어 만든 등대 전용 소형 보관 기구.",
+      "created": "2026-12-27",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }

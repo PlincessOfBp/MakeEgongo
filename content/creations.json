@@ -10925,5 +10925,45 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 다석 보관장",
+    "content": "솔가지 등대 1층의 차탁 위, 월염 수반과 다반 모퉁이에 얹어두는 완충용 차돌인 '월염 다석'을 일상적으로 보관하고 정돈하기 위해 만든 소형 석영 밀폐 상자. 등대지기 라잔이 찻자리를 마친 뒤 잔여 공명을 완벽히 거두기 위해 다석들을 나란히 꽂아 두는 홈이 파여 있으며, 찻물의 온기와 수반의 정적을 흐트러뜨리지 않는 서늘한 완충 림이 겹겹이 내장되어 있다.",
+    "tags": [
+      "월염 다석",
+      "등대",
+      "찻자리",
+      "석영 보관함"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-teastone-box",
+      "category": "기술",
+      "name": "월염 다석 보관장",
+      "summary": "월염 다석을 정돈하고 잔여 공명을 보존하기 위한 석영제 소형 보관함",
+      "details": "월염 다석들이 찻자리가 끝난 뒤에도 미세한 공명을 유지하며 서로 부딪쳐 흠집이 나지 않도록 석영 홈과 완충 림을 촘촘히 엮어 만든 등대 전용 소형 보관 기구."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-284",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T00:34:41+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teastone",
+      "w-tech-wolyeom-water-basin",
+      "w-tech-wolyeom-teatray",
+      "w-tech-wolyeom-teastone-box"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
