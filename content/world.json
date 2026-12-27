@@ -1357,6 +1357,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-teastone-tuner",
+      "category": "기술",
+      "name": "월염 다석 조율자 (月染 茶石 調律子)",
+      "summary": "월염 다석에 누적된 미세 조석 잔류 공명과 0.04도 유격을 정밀 방전·정돈하는 석영 촉 청동 조율 집게.",
+      "details": "월염 다석 보관장에 다석을 안치하기 전, 다석 표면에 맺힌 0.04도의 잉여 공명 전하를 석영 촉을 통해 흡수·방전시키는 소형 집게 형태의 정밀 도구. 시계 수리용 미세 핀셋의 원리를 응용해 세린이 제작했으며, 손잡이 내부의 월사 완충 림이 전하를 중화하여 다석의 광택과 흡수력을 영구히 유지해 준다.",
+      "created": "2026-12-27",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
