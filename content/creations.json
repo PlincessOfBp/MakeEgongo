@@ -10965,5 +10965,45 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "보관장에 깃든 새벽의 숨결",
+    "content": "솔가지 등대 1층, 차탁 한편에 새로 자리 잡은 석영제 '월염 다석 보관장'의 문이 부드럽게 닫혔다. 새벽 네 시 삼십팔 분을 넘기며 찻자리의 미세한 공명을 온전히 흡수한 월염 다석 세 개가 내부의 석영 홈에 안착하자, 틈새로 은은한 은청색 숨결이 서리처럼 번져 올랐다. \n\n모겐은 배달 가방을 고쳐 메며 보관장의 반투명한 벽면을 손가락 끝으로 가볍게 쓸어내렸다. \"바다의 맥박을 들이마신 돌멩이들이 저 상자 안에서 편히 잠드는군. 전신선도 시계탑도 이제는 비명을 지르지 않고 고요해.\" 세린은 석영 안경을 벗어 주머니에 넣고, 월빛 수첩의 마지막 여백에 0.04도의 유격이 마침내 보관장의 정적으로 갈무리되었음을 적어 넣었다. \n\n라잔은 온기가 일정하게 머무는 찻주전자를 쥐고 세 사람의 잔을 말없이 비워냈다. 석 달 전 사구 해변의 거친 폭풍우 속에서 차가운 파편으로 찾아왔던 검은 여울의 고동은, 온 도시의 전선과 톱니를 돌아 마침내 등대 구석 작은 석영장 속 온화한 쉼표로 가라앉아 있었다.",
+    "tags": [
+      "등대",
+      "월염다석",
+      "보관장",
+      "0.04도",
+      "라잔",
+      "세린",
+      "모겐"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-285",
+    "date": "2026-12-27",
+    "created_at": "2026-12-27T02:31:25+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teastone-box",
+      "w-tech-wolyeom-teastone",
+      "w-tech-wolyeom-water-basin",
+      "w-tech-wolyeom-teapot",
+      "w-culture-lantern"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-070"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
