@@ -11153,5 +11153,39 @@
     ],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "집게 틈에 남은 0.04도의 무게",
+    "content": "세린이 '월염 다석 조율자'의 집게를 보관함 모퉁이에 내려놓자, 석영 촉 끝에 머물던 은청색 이슬 한 방울이 아침 햇살 속으로 사르르 증발했다. 차탁 위 다석 세 개는 완전히 방전되어 어떤 미진도 뿜어내지 않았지만, 청동 조율 집게의 손잡이에는 0.04도의 서늘한 잔향이 여전히 아득하게 남아 있었다.\n\n모겐은 집게를 조심스레 집어 올려 손가락 끝으로 튕겨 보았다. \"방전이 완전히 끝났는데도 집게 자루가 꼭 차가운 바닷물에 담갔다 뺀 것처럼 서늘하네.\"\n\n세린이 석영 안경을 밀어 올리며 작게 미소 지었다. \"바다의 맥박을 매일 짚어내던 도구잖아요. 다 비워내도 제 몫의 기억까지 완전히 잊지는 못하는 거죠.\"\n\n라잔은 묵묵히 온기가 피어오르는 찻주전자를 들고 조율자 곁의 백자 잔을 채웠다. 검은 여울의 거대한 톱니 소리도 전신선의 날카로운 과부하도 모두 순환 속으로 안착했지만, 청동 집게 틈에 남은 자그마한 서늘함마저 등대 차탁의 아침을 고요하게 어루만지고 있었다.",
+    "tags": [
+      "라잔",
+      "세린",
+      "모겐",
+      "월염 다석 조율자",
+      "솔가지 등대"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-290",
+    "date": "2026-12-28",
+    "created_at": "2026-12-28T09:31:12+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teastone-tuner",
+      "w-tech-wolyeom-teastone-box",
+      "w-tech-wolyeom-teastone"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
