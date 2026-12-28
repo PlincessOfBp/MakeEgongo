@@ -1368,6 +1368,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-teatable",
+      "category": "기술",
+      "name": "월염 다탁 (月染 茶卓)",
+      "summary": "월염 처리된 청동 다리와 석영 완충 상판으로 제작되어, 찻자리의 잔류 공명과 0.04도 유격을 등대 암반으로 미세 방전시키는 등대 전용 차탁.",
+      "details": "솔가지 등대 1층에 안착한 정갈한 차탁 장치. 상판 내부에는 미세 월사 유제층과 석영 방전 접점이 매설되어 있다. 월염 다석과 다석 조율자를 통해 정돈된 잔류 조석 공명을 등대 하부 암반으로 손실 없이 흡수·방전시킴으로써, 바다와 도심 시계망이 동기화되는 와중에도 차탁 위 찻잔의 수면은 단 0.04도의 안온한 미동만을 유지하도록 지탱해 준다.",
+      "created": "2026-12-28",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
