@@ -11263,5 +11263,39 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "암반으로 내리는 0.04도의 온도",
+    "content": "솔가지 등대 1층, 라잔은 밤샘을 마친 손바닥을 새로 놓인 월염 다탁의 석영 상판 위에 가만히 내리짚었다. 미세하게 떨리던 차탁 모퉁이에서 은청색 잔광이 파르르 흩어지더니, 완충 처리된 청동 다리를 타고 등대 하부의 거친 암반 속으로 흔적도 없이 스며들었다.\n\n\"차탁이 온전히 자리를 잡았군요, 라잔 씨.\"\n\n세린이 콧등 위의 석영 안경을 주머니에 찔러 넣으며 나지막이 웃었다. 검은 여울의 거대한 맥박이 도심 전신선과 시계탑을 거쳐, 이 작은 차탁을 타고 바다 밑 암반으로 온전히 미끄러져 들어가는 순간이었다.\n\n모겐은 덧창을 밀어 열며 서늘한 아침 바닷바람을 들이마셨다. 찻잔 속에 맴돌던 0.04도의 유격마저 대지의 안온함으로 완벽하게 방전된 석영 상판 위에는, 오직 라잔이 끓여낸 찻주전자의 정갈한 온기만이 감돌고 있었다.",
+    "tags": [
+      "솔가지시",
+      "등대",
+      "월염다탁",
+      "차한잔의시간",
+      "정적"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-293",
+    "date": "2026-12-29",
+    "created_at": "2026-12-29T18:03:16+00:00",
+    "type": "단편",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-teatable",
+      "w-culture-lantern",
+      "w-geo-solgaji"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
