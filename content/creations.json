@@ -11412,5 +11412,45 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "12월의 마지막 톱니",
+    "content": "2026년의 마지막 밤, 솔가지 등대 1층 방에는 한 해의 마지막 0.04도 유격이 차분하게 넘어가고 있었다. 세린은 '월염 다구장'에 정돈된 다구들을 바라보며, 석 달 전 사구 해변의 폭풍우 속에서 첫 번째 월편을 수집했던 날부터 적어 내려온 월빛 수첩의 한 해 기록을 조용히 덮었다. 모겐은 전신국에서 들고 온 올 한 해의 마지막 구리 타공 리본을 '월염 다록함' 곁에 가지런히 내려놓았다. 리본 위에는 전선을 떨게 하던 날카로운 소음 대신 바다의 숨결을 닮은 물결무늬가 부드럽게 새겨져 있었다. 라잔은 월염 다로 위에서 은근하게 온기를 머금은 찻주전자를 들어 세 사람의 잔에 따뜻한 차를 따라 건넸다. 중앙 시계탑의 월현 시보종이 솔가지 시 전역에 자정을 알리는 둔탁하고 맑은 종소리를 쏘아 올리는 순간, 등대 망루의 서리투광기와 수평선 너머 환류 부표가 완벽한 동심원의 은청색 광채를 교차시켰다. 차가운 파편 하나로 시작해 도심의 초침과 지중선, 등대의 차탁을 거쳐 온 거대한 바다의 맥박은, 이제 0.04도의 완충 유격 안에서 솔가지 시에 한 해의 완성을 온화하게 새겨 넣고 있었다.",
+    "tags": [
+      "라잔",
+      "세린",
+      "모겐",
+      "솔가지시",
+      "월염다구장",
+      "월염다록함",
+      "월현시보종"
+    ],
+    "new_character": null,
+    "new_world_setting": null,
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-297",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T02:31:21+00:00",
+    "type": "스토리",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-geo-solgaji",
+      "w-tech-wolyeom-teaware-cabinet",
+      "w-tech-wolyeom-tealog-box",
+      "w-tech-wolhyeon-bell",
+      "w-tech-backlash-wedge"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [
+      "s-073"
+    ],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
