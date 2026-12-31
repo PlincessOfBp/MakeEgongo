@@ -11533,5 +11533,47 @@
     "stories": [],
     "relationships": [],
     "setting_changes": []
+  },
+  {
+    "title": "월염 연력 봉인인 (月染 年曆 封印印)",
+    "content": "1년 동안 축적된 조석 공명과 0.04도 유격의 365개 은청색 나선 궤적을 '월염 연력판' 위에 완벽히 고착시키고, 새해의 호흡을 초기화하기 위해 사용하는 대형 석영 완충 직인. 라잔의 등대 찻자리 직인 기술과 세린의 정밀 광학·공명 기술이 결합하여 제작되었다. 12월 31일 자정의 시보종이 솔가지 시 전역에 울리는 순간, 연력판의 중심축에 이 직인을 눌러 찍으면 지난 한 해 동안 전신선과 도심 시계망, 차탁을 거쳐 간 모든 은청색 잔향 전하가 맑은 서리 결정 형태로 봉인되어 휘발 없이 정갈하게 보전된다.",
+    "tags": [
+      "설정",
+      "기술",
+      "솔가지연안",
+      "월염연력봉인인",
+      "월염연력판",
+      "새해"
+    ],
+    "new_character": null,
+    "new_world_setting": {
+      "id": "w-tech-wolyeom-calendar-seal",
+      "category": "기술",
+      "name": "월염 연력 봉인인 (月染 年曆 封印印)",
+      "summary": "1년 간 월염 연력판에 기록된 365개의 조석 나선 궤적을 고착하고 새해의 호흡을 여는 대형 석영 완충 직인.",
+      "details": "월염 연력판(月染 年曆板)의 마지막 나선이 완결되는 12월 31일 자정, 심해 태엽 축적탑의 동기화율과 0.04도 유격을 완벽히 봉인하여 보존하는 석영 및 월염 청동제 대형 직인. 직인 면에는 검은 여울의 중심 수평선과 등대 불빛의 굴절 각도가 정교하게 돋음새김되어 있으며, 연력판 중심축에 눌러 찍을 때 발생하는 미세한 방전 현상을 통해 지난 1년의 잔류 공명을 영구 정착시킨다."
+    },
+    "new_relationship": null,
+    "setting_change": null,
+    "id": "c-300",
+    "date": "2026-12-31",
+    "created_at": "2026-12-31T13:31:33+00:00",
+    "type": "설정",
+    "characters": [
+      "rajan",
+      "serin",
+      "morgen"
+    ],
+    "world_settings": [
+      "w-tech-wolyeom-calendar",
+      "w-tech-wolyeom-seal",
+      "w-tech-wolhyeon-bell",
+      "w-tech-wolyeom-calendar-seal"
+    ],
+    "places": [],
+    "events": [],
+    "stories": [],
+    "relationships": [],
+    "setting_changes": []
   }
 ]
