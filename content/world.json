@@ -1412,6 +1412,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-culture-newyear-first-stroke",
+      "category": "관습",
+      "name": "새해 첫 톱니의 맞물림 (初齒車 同期)",
+      "summary": "1월 1일 새벽, 봉인된 연력판 너머로 검은 여울의 첫 조석 맥동이 밀려올 때 도심 기계망의 유격을 0.04도로 재설정하고 첫 차를 나누는 관습.",
+      "details": "연력판이 봉인된 뒤 맞는 새해 첫 새벽, 등대지기와 시보사, 전신국 배달부들이 모여 검은 여울의 첫 맥박을 확인하고 0.04도의 유격을 기계망에 초기화하며 등대 차를 나누는 솔가지 시 기술자들의 정례 관습이다.",
+      "created": "2027-01-01",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
