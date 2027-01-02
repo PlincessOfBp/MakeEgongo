@@ -1423,6 +1423,17 @@
       "related_characters": [],
       "related_stories": [],
       "related_creations": []
+    },
+    {
+      "id": "w-tech-wolyeom-newyear-paper",
+      "category": "기술",
+      "name": "월염 연초지 (月染 年初紙)",
+      "summary": "새해 첫 톱니의 맞물림 직후, 연력판의 첫 나선 공명과 월염 수반의 정제수로 압착 제작하는 새해 전용 특수 기록지.",
+      "details": "새해 첫날 검은 여울의 첫 조석 파동과 연력판의 첫 번째 나선 공명을 흡수시켜 제작되는 특수 압착지. 0.04도의 유격을 머금어 내구성과 공명 보존성이 극대화되어 있으며, 월사 잉크로 쓴 활자를 번짐 없이 영구 고착시킨다. 솔가지 전신국과 등대지기가 한 해의 기계적·조석적 맥박을 기록하는 새해 월빛 수첩의 내지로 사용된다.",
+      "created": "2027-01-02",
+      "related_characters": [],
+      "related_stories": [],
+      "related_creations": []
     }
   ]
 }
